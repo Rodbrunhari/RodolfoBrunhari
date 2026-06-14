@@ -1,0 +1,40 @@
+body {
+  font-family: Verdana;
+  color: #333333;
+  padding: 20px;
+}
+h1 {
+  color: #2c3e50;
+  text-align: center;
+}
+h2, h3 {
+  color: #34495e;
+}
+p {
+  margin-bottom: 15px;
+  text-align: justify;
+}
+ul {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+li {
+  margin-bottom: 8px;
+}
+.img-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 10%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+.img-side {
+  display: block;
+  width: 30%;
+  height: auto;
+  border-radius: 8px;
+  margin: 20px;
+}
